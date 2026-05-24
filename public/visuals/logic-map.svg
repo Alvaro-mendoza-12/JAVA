@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Mapa de pensamiento algoritmico</title>
+  <desc id="desc">Flujo visual desde un enunciado hasta codigo Java mediante entrada proceso decision y salida.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#08100e"/>
+      <stop offset=".5" stop-color="#101820"/>
+      <stop offset="1" stop-color="#171016"/>
+    </linearGradient>
+    <linearGradient id="path" x1="0" x2="1">
+      <stop offset="0" stop-color="#69db7c"/>
+      <stop offset=".45" stop-color="#66d9e8"/>
+      <stop offset=".75" stop-color="#ffd43b"/>
+      <stop offset="1" stop-color="#ff8cc6"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <g opacity=".16" stroke="#fff" stroke-width="2">
+    <path d="M0 120h1200M0 240h1200M0 360h1200M0 480h1200M0 600h1200M120 0v800M240 0v800M360 0v800M480 0v800M600 0v800M720 0v800M840 0v800M960 0v800M1080 0v800"/>
+  </g>
+  <path d="M170 400C310 170 520 185 600 390s294 228 430 5" fill="none" stroke="url(#path)" stroke-width="20" stroke-linecap="round" opacity=".28" filter="url(#blur)"/>
+  <path d="M170 400C310 170 520 185 600 390s294 228 430 5" fill="none" stroke="url(#path)" stroke-width="8" stroke-linecap="round"/>
+  <g font-family="Arial, sans-serif" font-size="22" fill="#f8fafc">
+    <g transform="translate(95 318)">
+      <rect width="190" height="150" rx="8" fill="#0b1116" stroke="#69db7c" stroke-opacity=".55"/>
+      <circle cx="42" cy="46" r="16" fill="#69db7c"/>
+      <text x="72" y="54">Entrada</text>
+      <rect x="36" y="86" width="118" height="10" rx="3" fill="#fff" opacity=".2"/>
+      <rect x="36" y="110" width="88" height="10" rx="3" fill="#fff" opacity=".14"/>
+    </g>
+    <g transform="translate(330 118)">
+      <rect width="210" height="150" rx="8" fill="#0b1116" stroke="#66d9e8" stroke-opacity=".55"/>
+      <circle cx="42" cy="46" r="16" fill="#66d9e8"/>
+      <text x="72" y="54">Proceso</text>
+      <path d="M40 102h130M40 126h90" stroke="#fff" stroke-opacity=".2" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(515 318)">
+      <path d="M110 0l110 75-110 75L0 75z" fill="#0b1116" stroke="#ffd43b" stroke-opacity=".6" stroke-width="3"/>
+      <circle cx="72" cy="75" r="13" fill="#ffd43b"/>
+      <text x="98" y="82">Decision</text>
+    </g>
+    <g transform="translate(745 515)">
+      <rect width="230" height="150" rx="8" fill="#0b1116" stroke="#ff8cc6" stroke-opacity=".55"/>
+      <circle cx="42" cy="46" r="16" fill="#ff8cc6"/>
+      <text x="72" y="54">Repeticion</text>
+      <path d="M72 112c28-38 86-38 116 0M188 112l-18-2 7-17" fill="none" stroke="#ff8cc6" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(938 318)">
+      <rect width="190" height="150" rx="8" fill="#0b1116" stroke="#69db7c" stroke-opacity=".55"/>
+      <circle cx="42" cy="46" r="16" fill="#69db7c"/>
+      <text x="72" y="54">Salida</text>
+      <rect x="36" y="88" width="126" height="10" rx="3" fill="#fff" opacity=".2"/>
+      <rect x="36" y="114" width="96" height="10" rx="3" fill="#fff" opacity=".14"/>
+    </g>
+  </g>
+  <g opacity=".75">
+    <circle cx="170" cy="400" r="12" fill="#69db7c"/>
+    <circle cx="435" cy="198" r="12" fill="#66d9e8"/>
+    <circle cx="625" cy="393" r="12" fill="#ffd43b"/>
+    <circle cx="860" cy="590" r="12" fill="#ff8cc6"/>
+    <circle cx="1030" cy="395" r="12" fill="#69db7c"/>
+  </g>
+</svg>
